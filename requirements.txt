@@ -20,8 +20,10 @@ faiss-cpu
 
 
 ## notebook
+
 jupyter
 ipykernel
+
 
 ## WEB APP
 
