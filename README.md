@@ -35,4 +35,41 @@ git push
 ```
 
 
+### MAKE REQUIREMENTS FILE
+
+```
+
+python-dotenv
+
+
+
+langchain
+langchain-core
+langchain-community
+
+
+
+## LLM PROVIDER
+
+langchain-groq
+langchain-text-splitters
+
+
+## VECTORE STORE
+
+faiss-cpu
+
+
+## notebook
+
+jupyter
+ipykernel
+
+
+## WEB APP
+
+streamlit
+
+
+```
 
