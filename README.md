@@ -1,4 +1,4 @@
-### STEPS TO PRACTICE
+### STEPS TO FOLLOW
 
 1. Install uv
 
